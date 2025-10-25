@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>🎨 Teoria del Color APP</title>
+<link rel="stylesheet" href="./style.css">
+</head>
+<body>
+<div class="container">
+<h1>🎨 Teoria del Color</h1>     
+
+<div class="content">
+<div class="left">
+ <!-- Generador -->
+  <section class="mix-section">
+<h2>Mezclador de Colores</h2>
+<div class="color-selection">
+<input type="color" id="color1" value="#0000FF">
+<input type="color" id="color2" value="#FF0000">
+</div>
+<button id="generateBtn">Mezclar</button>
+
+<div id="resultContainer">
+<div id="mixedColor" class="color-box" aria-hidden="true"></div>
+<p id="hexColor" class="info-line"></p>
+<p id="colorInfo" class="info-line"></p>
+</div>
+
+<div class="actions">
+<button id="pickFromWheel">Seleccionar 2 colores desde el círculo</button>
+<button id="toggleTheory">Mostrar / Ocultar teoría</button>
+</div>
+</section>
+</div>
+
+<div class="right">
+ <section class="circle-section">
+<h2>Círculo Cromático (clic para seleccionar)</h2>
+<canvas id="colorCircle" width="320" height="320" aria-label="Círculo cromático"></canvas>
+<div id="colorDetails" class="info-line"></div>
+<div id="selectedColors" class="info-line">Seleccionados:<span id="selA">-</span>, <span id="selB">-</span></div>
+ </section>
+</div>
+
+
+</div>
+
+<!-- Teoría (ocultable) -->
+<section id="theorySection" class="theory-section hidden">
+<h2>La teoría del color</h2>
+<p>La teoría del color es el estudio de cómo los colores interactúan entre sí y cómo afectan nuestras percepciones y emociones. 
+        Es fundamental en pintura, diseño gráfico, decoración y arte digital.</p>
+
+<h3>🌈 1. COLORES PRIMARIOS</h3>
+<p>Los colores primarios son los que no se pueden obtener mezclando otros colores.
+        Son la base de todos los demás colores.</p>
+<p><strong>Modelo tradicional (pintura o pigmentos):</strong></p>
+<ul>
+<li>🔴 Rojo</li>
+<li>🟡 Amarrillo</li>
+<li>🔵 Azul</li>
+</ul>
+<p><strong>Modelo digital (luz – RGB):</strong></p>
+<ul>
+<li>🔴 Rojo (Red)</li>
+<li>🟢 Verde (Green)</li>
+<li>🔵 Azul (Blue)</li>
+</ul>
+<p><em>🧠 Nota:</em> En pintura usamos pigmentos, por eso el modelo es RYB (Red, Yellow, Blue). En pantallas usamos luz, por eso es RGB (Red, Green, Blue).</p>
+
+<h3>🟢 2. COLORES SECUNDARIOS</h3>
+<p>Se obtienen mezclando dos colores primarios en partes iguales:</p>
+<table class="theory-table">
+<thead><tr><th>Mescla</th></tr><th>Resultado</th><th>Color Secundario</th></thead>
+<tbody>
+<tr><td>Rojo + Amarillo</td><td>🟠</td><td><strong>Naranja</strong></td></tr>
+<tr><td>Amarillo + Azul</td><td>🟢</td><td><strong>Verde</strong></td></tr>
+<tr><td>Azul + Rojo</td><td>🟣</td><td><strong>Violeta (Púrpura)</strong></td></tr>
+</tbody>
+</table>
+
+
+
+
+</section>
+
+
+</div>
+<script src="./script.js"></script>
+<script scr="./colorUtils.js"></script>
+</body>
+</html>

@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>🎨 Teoría del Color — App</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>🎨 TEORÍA DEL COLOR</h1>
+
+    <div class="content">
+      <div class="left">
+        <!-- Generador -->
+        <section class="mix-section">
+          <h2>Mezclador de Colores</h2>
+          <div class="color-selection">
+            <input type="color" id="color1" value="#FF0000" />
+            <input type="color" id="color2" value="#0000FF" />
+          </div>
+          <button id="generateBtn">Mezclar</button>
+
+          <div id="resultContainer">
+            <div id="mixedColor" class="color-box" aria-hidden="true"></div>
+            <p id="hexColor" class="info-line"></p>
+            <p id="colorInfo" class="info-line"></p>
+          </div>
+
+          <div class="actions">
+            <button id="pickFromWheel">Seleccionar 2 colores desde el círculo</button>
+            <button id="toggleTheory">Mostrar / Ocultar teoría</button>
+          </div>
+        </section>
+      </div>
+
+      <div class="right">
+        <!-- Círculo cromático (interactivo) -->
+        <section class="circle-section">
+          <h2>Círculo Cromático (clic para seleccionar)</h2>
+          <canvas id="colorCircle" width="320" height="320" aria-label="Círculo cromático"></canvas>
+          <div id="colorDetails" class="info-line"></div>
+          <div id="selectedColors" class="info-line">Seleccionados: <span id="selA">—</span> , <span id="selB">—</span></div>
+        </section>
+      </div>
+    </div>
+
+ <!-- NUEVA SECCIÓN  este no todavia-->
+    <section class="analyzer-section">
+      <h2>🔍 Analizar un color</h2>
+      <p>Selecciona un color y descubre de qué mezcla proviene.</p>
+      <input type="color" id="analyzeColor" value="#FFA500" />
+      <div id="analyzeResult" class="info-line"></div>
+    </section>
+
+
+    <!-- Teoría (ocultable) -->
+    <section id="theorySection" class="theory-section hidden">
+      <h2>La teoría del color</h2>
+
+      <p>
+        La teoría del color es el estudio de cómo los colores interactúan entre sí y cómo afectan nuestras percepciones y emociones. 
+        Es fundamental en pintura, diseño gráfico, decoración y arte digital.
+      </p>
+
+      <h3>🌈 1. COLORES PRIMARIOS</h3>
+      <p>
+        Los colores primarios son los que no se pueden obtener mezclando otros colores.
+        Son la base de todos los demás colores.
+      </p>
+      <p><strong>Modelo tradicional (pintura o pigmentos):</strong></p>
+      <ul>
+        <li>🔴 Rojo</li>
+        <li>🔵 Azul</li>
+        <li>🟡 Amarillo</li>
+      </ul>
+
+      <p><strong>Modelo digital (luz – RGB):</strong></p>
+      <ul>
+        <li>🔴 Rojo (Red)</li>
+        <li>🟢 Verde (Green)</li>
+        <li>🔵 Azul (Blue)</li>
+      </ul>
+
+      <p><em>🧠 Nota:</em> En pintura usamos pigmentos, por eso el modelo es RYB (Red, Yellow, Blue). En pantallas usamos luz, por eso es RGB (Red, Green, Blue).</p>
+
+      <h3>🟢 2. COLORES SECUNDARIOS</h3>
+      <p>Se obtienen mezclando dos colores primarios en partes iguales:</p>
+      <table class="theory-table">
+        <thead><tr><th>Mezcla</th><th>Resultado</th><th>Color Secundario</th></tr></thead>
+        <tbody>
+          <tr><td>Rojo + Amarillo</td><td>🟠</td><td><strong>Naranja</strong></td></tr>
+          <tr><td>Amarillo + Azul</td><td>🟢</td><td><strong>Verde</strong></td></tr>
+          <tr><td>Azul + Rojo</td><td>🟣</td><td><strong>Violeta (Púrpura)</strong></td></tr>
+        </tbody>
+      </table>
+
+      <!-- Puedes añadir aquí más contenido teórico (terciarios, armónicos, ejemplos, etc.) -->
+       <!-- Puedes añadir aquí más contenido teórico (terciarios, armónicos, ejemplos, etc.) -->
+<h2>Colores Terciarios</h2>
+<p>Los colores terciarios se obtienen mezclando un color primario con un color secundario adyacente en la rueda de colores. Por ejemplo: rojo-anaranjado, azul-verde, amarillo-verde.</p>
+
+<h2>Colores Armónicos</h2>
+<p>La armonía de colores se refiere a combinaciones que resultan agradables a la vista. Algunos esquemas comunes:</p>
+<ul>
+  <li><strong>Complementarios:</strong> Colores opuestos en la rueda de colores (ej. azul y naranja).</li>
+  <li><strong>Análogos:</strong> Colores vecinos en la rueda (ej. rojo, rojo-anaranjado y naranja).</li>
+  <li><strong>Triádicos:</strong> Tres colores equidistantes en la rueda (ej. rojo, azul y amarillo).</li>
+</ul>
+
+<h2>Ejemplos Prácticos</h2>
+<p>Al combinar colores armónicos en diseño web o gráfico, se puede:</p>
+<ul>
+  <li>Resaltar elementos importantes usando colores complementarios.</li>
+  <li>Crear transiciones suaves usando colores análogos.</li>
+  <li>Lograr contraste equilibrado con esquemas triádicos.</li>
+</ul>
+
+    </section>
+  
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
